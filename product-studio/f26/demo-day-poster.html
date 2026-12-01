@@ -34,6 +34,25 @@
     />
     <!--<![endif]-->
 
+    <!-- Fonts declared directly as well, for editors and clients that drop the
+         <link> above (Resend's editor does). Own block so nothing else depends on it. -->
+    <style type="text/css">
+      @font-face {
+        font-family: "Big Shoulders Display";
+        font-style: normal;
+        font-weight: 600 800;
+        font-display: swap;
+        src: url(https://fonts.gstatic.com/s/bigshouldersdisplay/v24/fC1_PZJEZG-e9gHhdI4-NBbfd2ys3SjJCx1czNDuDJAM2w.woff2) format("woff2");
+      }
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 400 700;
+        font-display: swap;
+        src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2) format("woff2");
+      }
+    </style>
+
     <!-- Layout is mobile-first: inline styles are the phone layout and work with no
          <style> support at all. This block only scales things up on wide screens. -->
     <style type="text/css">
