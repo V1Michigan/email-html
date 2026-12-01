@@ -1,61 +1,35 @@
-MEET PRODUCT STUDIO | FALL 2026
+SUBJECT: [V1] Demo Day is BACK ‼️
 
-YOU'RE INVITED TO DEMO DAY
+DEMO DAY IS BACK
 
-WHEN:  [DATE] · [TIME]
-WHERE: [LOCATION]
+Hey everyone,
 
-Hi everyone,
+It's that time of the semester again!
 
-[EMAIL BLAST COPY FROM NOTION]
+Demo Day is where we bring students from across campus to share what
+they've been working on, from first prototypes to fully built products.
+This is your chance to meet new people, explore new projects, and see what
+students are building next.
 
-RSVP: [RSVP_LINK]
+Here's what's waiting for you:
+- 10 demos from builders in the V1 community
+- 20+ tablers working on some very ambitious projects
+- VCs and angel investors looking to discover early stage talent
+- Awards for the top 3 demos, People's Choice Award, raffle, and a merch
+  pop-up
 
-MEET THE COHORT
+Come see what Michigan's best and brightest are building.
 
-SRI BALAJI
-Building a LIDAR drone that automates construction QA.
+WHEN:  Thursday, 12/03 | 6:00 PM - 8:00 PM
+WHERE: Blau Colloquium
+Food & drinks provided!
 
-BELVA FIANKO and SHRIYA VISWANATHAN
-Building a fax-free medical record exchange for hospitals.
+RSVP: https://v1michigan.com/demoday?utm_source=email
 
-JIVIKA GULRAJANI and NILAY MISHRA
-Building an agent that updates procurement rules from repeat approvals.
+Best,
+Ishan Kunam
 
-AYUSH KUNJADIA
-Building lithium batteries for drones and robots.
-
-AUSTIN JACKSON
-Building a router that efficiently routes requests to an agent.
-
-VARCHAS KUKREJA
-Building an agent that tells creators what to film before it trends.
-
-BENNETT LEE
-Building admin software that simplifies childcare licensing.
-
-JUSTIN RODRIGUEZ
-Building an AI platform that helps builders win government contracts.
-
-AYO OGUNYEBI
-Building affordable, self-managing solar for Caribbean households.
-
-VEER MISTRY
-Building software that helps PE firms capture founder know-how after a
-buyout.
-
-RHEA PAWAR
-Building a referral copilot that gets patients with urgent needs to
-specialists faster.
-
-ZOË YU
-Building a tracker that turns zoo enclosure videos into behavioral data.
-
-SARBANI SENGUPTA and HINAKO NISHI
-Building a drone gripper that collects plant samples from cliffs and
-canopies.
-
-See you there,
-the V1 team
-
-V1 @ Michigan · https://v1michigan.com?utm_source=demo-day-email
+On behalf of the V1 team
+—
+V1 is the University of Michigan's community for student builders.
+Learn more at https://v1michigan.com?utm_source=email
